@@ -1,0 +1,6 @@
+2025-01-15 14:23:01 | INFO     | trading_bot.cli     | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=N/A
+2025-01-15 14:23:01 | DEBUG    | trading_bot.client  | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1736951381123}
+2025-01-15 14:23:01 | INFO     | trading_bot.client  | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=N/A
+2025-01-15 14:23:02 | DEBUG    | trading_bot.client  | Response: {'orderId': 3422115788, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-Cb7ytekJab12345', 'price': '0', 'avgPrice': '94321.50', 'origQty': '0.01', 'executedQty': '0.01', 'cumQty': '0.01', 'cumQuote': '943.215', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1736951382000}
+2025-01-15 14:23:02 | INFO     | trading_bot.client  | Order accepted | orderId=3422115788 status=FILLED
+2025-01-15 14:23:02 | INFO     | trading_bot.orders  | Order placed successfully | orderId=3422115788 status=FILLED
